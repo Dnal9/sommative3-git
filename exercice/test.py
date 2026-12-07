@@ -7,5 +7,11 @@ def saluer(nom):
     return f"Bonjour {nom}, bienvenue dans l'exercice Git !"
 
 
+def au_revoir(nom):
+    """Retourne un message d'au revoir (ajouté dans branche1)."""
+    return f"Au revoir {nom}, à la prochaine !"
+
+
 if __name__ == "__main__":
     print(saluer("Daniel"))
+    print(au_revoir("Daniel"))
